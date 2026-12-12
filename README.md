@@ -1,12 +1,15 @@
-# Planejador de Estudos
-
-Avaliação P3, Desafio Computacional: da ideia à solução. Área: **Educação**.
+# Avaliação P3
 
 ## Identificação
-*Instituição:* Universidade federal do Maranhão
-*Curso:* Bacharel interdisciplinar em ciência e tecnologia
-*Alunos:* Anderson Diego Araujo de Freitas, Antonio Igor Campelo Mendes, Iago Gabriel Machado Rodrigues, Joel Cristhian Messias de Menezes, Samuel Pinheiro dos Santos, Sostenes Santos e Santos
+**Instituição:** Universidade federal do Maranhão
 
+**Curso:** Bacharel interdisciplinar em ciência e tecnologia
+
+**Alunos:** Anderson Diego Araujo de Freitas, Antonio Igor Campelo Mendes, Iago Gabriel Machado Rodrigues, Joel Cristhian Messias de Menezes, Samuel Pinheiro dos Santos, Sostenes Santos e Santos
+
+# Planejador de Estudos
+
+Desafio Computacional: Da ideia à solução. Área: **Educação**.
 
 ## Etapa 1: Compreensão do problema
 
