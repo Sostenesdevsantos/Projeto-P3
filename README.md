@@ -45,23 +45,31 @@ Exemplo: uma prova com importância 5 e 6 h, daqui a 2 dias (3 dias disponíveis
 
 ## Etapa 3: Representação da solução
 
-### Fluxograma
+### Fluxograma 1: menu principal
+
+Depois de cada ação (1 a 4), o programa volta ao menu.
 
 ```mermaid
 flowchart TD
-    A([Início]) --> B[Carregar tarefas.json]
-    B --> C[/Mostrar menu e ler opção/]
-    C --> D{Opção}
-    D -->|1| E[Cadastrar tarefa e salvar]
-    D -->|2| F[Ordenar e listar pendentes]
-    D -->|3| G[Ler horas livres e montar plano]
-    D -->|4| H[Marcar como concluída e salvar]
-    D -->|inválida| C
-    D -->|0| I([Fim])
-    E --> C
-    F --> C
-    G --> C
-    H --> C
+    A([Início]) --> B[Carregar tarefas salvas]
+    B --> C{"Menu: qual opção?"}
+    C -->|1| D["Cadastrar tarefa"]
+    C -->|2| E["Ver tarefas por prioridade"]
+    C -->|3| F["Gerar plano de hoje"]
+    C -->|4| G["Concluir tarefa"]
+    C -->|0| H([Fim])
+```
+
+### Fluxograma 2: gerar plano de hoje (opção 3)
+
+```mermaid
+flowchart TD
+    A[/Informar horas livres/] --> B[Ordenar tarefas pendentes]
+    B --> C{"Há horas livres e<br>tarefas na lista?"}
+    C -->|Sim| D["Pôr a próxima tarefa<br>no plano e descontar<br>as horas"]
+    D --> C
+    C -->|Não| E[/Mostrar o plano/]
+    E --> F([Voltar ao menu])
 ```
 
 ### Pseudocódigo do plano de estudos
