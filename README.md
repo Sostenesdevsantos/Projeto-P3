@@ -9,7 +9,9 @@
 
 # Planejador de Estudos
 
-Desafio Computacional: Da ideia à solução. Área: **Educação**.
+Desafio Computacional: Da ideia à solução. 
+
+Área: **Educação**.
 
 ## Etapa 1: Compreensão do problema
 
