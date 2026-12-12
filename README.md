@@ -3,16 +3,10 @@
 Avaliação P3, Desafio Computacional: da ideia à solução. Área: **Educação**.
 
 ## Identificação
+*Instituição:* Universidade federal do Maranhão
+*Curso:* Bacharel interdisciplinar em ciência e tecnologia
+*Alunos:* Anderson Diego Araujo de Freitas, Antonio Igor Campelo Mendes, Iago Gabriel Machado Rodrigues, Joel Cristhian Messias de Menezes, Samuel Pinheiro dos Santos, Sostenes Santos e Santos
 
-
-|---|---|
-| Instituição | Universidade federal do Maranhão|
-| Curso | Bacharel interdisciplinar em ciência e tecnologia|
-| Integrante 1 | _nome completo_ |
-| Integrante 2 | _nome completo_ |
-| Integrante 3 | _nome completo_ |
-| Integrante 4 (opcional) | _nome completo_ |
-| Integrante 5 (opcional) | _nome completo_ |
 
 ## Etapa 1: Compreensão do problema
 
