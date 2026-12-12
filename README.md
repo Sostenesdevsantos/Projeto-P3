@@ -6,8 +6,8 @@ Avaliação P3, Desafio Computacional: da ideia à solução. Área: **Educaçã
 
 | Item | Preencher |
 |---|---|
-| Instituição | _nome da instituição_ |
-| Curso | _nome do curso_ |
+| Instituição | Universidade federal do Maranhão|
+| Curso | Bacharel interdisciplinar em ciência e tecnologia|
 | Integrante 1 | _nome completo_ |
 | Integrante 2 | _nome completo_ |
 | Integrante 3 | _nome completo_ |
