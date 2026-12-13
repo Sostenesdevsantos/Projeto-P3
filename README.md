@@ -132,9 +132,25 @@ python planejador_estudos.py
 
 ## Etapa 5: Reflexão crítica
 
-Cada integrante escreve o próprio testemunho. Perguntas de apoio: o que aprendi? Qual parte foi mais difícil? Onde usarei isso?
-
-**Integrante 1 (_nome_):** _escrever aqui_
+**Anderson diego araujo de freitas:** O que aprendi
+comecei achando que programar era só decorar comando, logo vi que antes vem o pensar, decompor um problema, reconhecer padrões, abstrair o que não importa e montar um algoritmo, mudou o jeito como encaro qualquer tarefa.
+Depois a gente colocou isso em prática com a lógica de programação e a dinâmica de programar a “máquina de misto”. Ali caiu a ficha: o computador faz exatamente o que mandamos, não o que a gente quis dizer. Pseudocódigo e fluxograma me ajudaram a organizar a ideia antes de escrever o código.
+No Python, passamos por variáveis, tipos, operadores, if, elif, else e match case, e depois listas e dicionários. Também entendi que fazer funcionar é só o começo. Refatorar, seguir boas práticas e versionar o código evitam muita dor de cabeça.
+Do outro lado, vi o que acontece “por baixo do capô”: arquitetura de Von Neumann, CPU, ciclo de busca, memórias, barramentos, entrada e saída, aprendi também conversão de bases, tabela ASCII e tipos de software. Por fim, métodos ágeis, ciclo de vida do software, paradigmas e mercado me mostraram que desenvolver um sistema é bem mais que digitar código.
+Minha maior dificuldade foi a conversão de bases, no começo binário, octal, decimal e hexadecimal pareciam quatro idiomas diferentes. Eu errava a ordem dos restos, me perdia nas potências e esquecia que, no hexadecimal, o A vale 10. Só melhorou quando parei de decorar e entendi que a lógica é a mesma: cada posição vale uma potência da base. Fazer a calculadora de bases no laboratório ajudou muito, porque para ensinar o computador eu precisei entender de verdade.
+onde irei utilizar os conteúdos:
+O Pensamento computacional pode ser usado: Para quebrar qualquer problema grande, na faculdade, no trabalho ou em casa;
+Algoritmos, pseudocódigo e fluxograma: Para planejar um programa ou explicar um processo antes de executar;
+Variáveis, tipos e operadores: Em cálculos e cadastros, como média de notas ou controle de gastos;
+Condicionais (if, match case): Em decisões como aprovar ou reprovar, menus, validação de senha;
+Listas, dicionários e CRUD: Em agendas, estoques e cadastro de alunos ou clientes;
+Boas práticas, refatoração e versionamento: Em projetos em grupo e no GitHub, sem perder o que já funcionava;
+Hardware e arquitetura: Para escolher ou diagnosticar um computador e entender por que um programa fica lento;
+Conversão de bases e ASCII: Em redes, cores no design, memória e codificação de texto;
+Tipos de software: Para escolher a ferramenta certa e entender licenças;
+Métodos ágeis e ciclo de vida: Para organizar um projeto: levantar, desenvolver, testar, entregar e manter;
+Paradigmas e mercado: Para escolher linguagens e a área em que quero atuar.
+No fim, saio diferente de como entrei, ainda travo em alguns exercícios, mas agora sei por onde começar: respiro, divido o problema em partes e testo uma etapa de cada vez.
 
 **Integrante 2 (_nome_):** _escrever aqui_
 
