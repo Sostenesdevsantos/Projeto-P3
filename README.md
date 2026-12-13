@@ -161,8 +161,11 @@ Com o desenvolvimento do Planejador de Estudos, consegui perceber como os conte�
 Como trabalho em um almoxarifado, consegui relacionar vários assuntos da disciplina com a minha rotina profissional, principalmente na organização de informações, no controle de estoque e na possibilidade de automatizar algumas tarefas.
 A disciplina me ajudou a enxergar novas possibilidades dentro da computação e despertou ainda mais meu interesse em aprender programação e desenvolver soluções que possam ser úteis tanto na faculdade quanto no trabalho. </p>
 
-**Integrante 3 (_nome_):** _escrever aqui_
-
+**Sostenes santos e santos**
+<p align="justify"> Antes de cursar Fundamentos da Computação, eu enxergava a tecnologia apenas como usuário e achava que desenvolver sistemas era um processo puramente técnico. Com o passar das aulas, mudei completamente essa visão: descobri que o verdadeiro trabalho começa no raciocínio lógico, analisando um problema complexo e desenhando o caminho para resolvê-lo antes mesmo de digitar qualquer comando.
+Ferramentas como fluxogramas e pseudocódigo se tornaram meus principais aliados para colocar as ideias no papel e evitar erros bobos. Quando partimos para a prática em Python, foi muito gratificante ver a lógica ganhar vida através de variáveis, estruturas de decisão, listas e dicionários. Além disso, aprender sobre organização de código, refatoração e o uso do GitHub me mostrou como o trabalho colaborativo funciona no mundo real da programação.
+A parte teórica sobre arquitetura de computadores, funcionamento de hardware, memória, sistemas numéricos e tabela ASCII trouxe uma clareza que eu nunca tive sobre como a máquina realmente interpreta o que fazemos.Confesso que lidar com bases diferentes — especialmente binário e hexadecimal — exigiu bastante paciência e treino até que o raciocínio ficasse natural, mas os exercícios práticos foram fundamentais para destravar esse conteúdo.
+Entender também sobre metodologias ágeis, ciclo de vida de software e o mercado de TI fechou o semestre com chave de ouro, conectando a sala de aula com a profissão. Hoje me sinto muito mais preparado e confiante: não tenho mais medo de encarar problemas difíceis, pois aprendi a manter a calma, estruturar cada etapa e transformar ideias em soluções reais, tanto na vida acadêmica quanto nos desafios profissionais que virão.
 **Integrante 4 (_nome_):** _escrever aqui_f
 
 **Integrante 5 (_nome_):** _escrever aqui_
