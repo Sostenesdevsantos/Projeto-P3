@@ -161,7 +161,17 @@ Com o desenvolvimento do Planejador de Estudos, consegui perceber como os conte�
 Como trabalho em um almoxarifado, consegui relacionar vários assuntos da disciplina com a minha rotina profissional, principalmente na organização de informações, no controle de estoque e na possibilidade de automatizar algumas tarefas.
 A disciplina me ajudou a enxergar novas possibilidades dentro da computação e despertou ainda mais meu interesse em aprender programação e desenvolver soluções que possam ser úteis tanto na faculdade quanto no trabalho. </p>
 
-**Integrante 3 (_nome_):** _escrever aqui_
+**Integrante 3 (_Antonio Igor Campelo Mendes_):** _Quando comecei Fundamentos de Computação, não imaginava o quanto ia aprender. Descobri como uma máquina funciona por dentro, o que acontece por trás da tela quando usamos o computador, e isso mudou a forma como eu enxergo a tecnologia no dia a dia.
+
+No começo foi desafiador entender Python, mas, com o decorrer das aulas, foi ficando cada vez mais fácil. Aprendi que todo problema grande fica mais simples quando dividido em partes pequenas, e isso vale também para a vida. Aprendi ainda a ter paciência com o erro: ele não é fracasso, é uma pista de como melhorar.
+
+Dois tópicos que achei muito interessantes e úteis foram listas e dicionários, que mostram como organizar e guardar informações de um jeito prático.
+
+As aulas foram muito boas, e o professor ensinou muito bem, com calma, bons exemplos e sempre disposto a tirar dúvidas.
+
+Me interessei muito pela programação e quero continuar aprendendo, inclusive outras linguagens, como o R, que é muito importante na engenharia ambiental, área que quero seguir. O Python que aprendemos abriu meus interesses e vai facilitar o aprendizado de outras linguagens.
+
+Sou muito grato ao professor e a toda a experiência!_
 
 **Integrante 4 (_nome_):** _escrever aqui_f
 
