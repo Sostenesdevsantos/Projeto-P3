@@ -19,7 +19,7 @@ Desafio Computacional: Da ideia à solução.
 
 **Beneficiados.** Estudantes do ensino superior, técnico e médio, em especial quem concilia estudo e trabalho.
 
-**Contribuição da computação.** O programa guarda as atividades, calcula a prioridade de cada uma com o mesmo critério e monta um plano para as horas disponíveis no dia.
+**Contribuição da computação.** O programa guarda as atividades, calcula a prioridade de cada uma com o mesmo critério e monta um plano para as horas disponíveis no dia. Desse modo, a computação auxilia os alunos a obterem êxito na sua jornada acadêmica, organizando de forma ágil tendo como referência a matriz de GUT que ajuda a decidir qual problema ou tarefa resolver primeiro ao definir seus critérios.
 
 ## Etapa 2: Pensamento computacional
 
