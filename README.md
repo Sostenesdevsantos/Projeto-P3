@@ -153,10 +153,16 @@ Paradigmas e mercado: Para escolher linguagens e a área em que quero atuar.
 No fim, saio diferente de como entrei, ainda travo em alguns exercícios, mas agora sei por onde começar: respiro, divido o problema em partes e testo uma etapa de cada vez. </p>
 
 
-**Integrante 2 (_nome_):** _escrever aqui_
+**Samuel Pinheiro dos Santos:**
+<p align="justify"> Durante a disciplina de Fundamentos da Computação, aprendi que programar não é simplesmente escrever códigos, mas entender um problema e pensar na melhor forma de resolvê-lo. Os conteúdos de pensamento computacional, pseudocódigo e fluxogramas me ajudaram a entender melhor como organizar minhas ideias antes de começar a programar.
+Nas aulas práticas de Python, aprendi a trabalhar com variáveis, condicionais, listas e dicionários. Também consegui entender melhor a importância de organizar o código e utilizar ferramentas como o GitHub para desenvolver trabalhos em equipe.
+Além da programação, pude aprender mais sobre o funcionamento dos computadores, seus componentes, a diferença entre hardware e software e como funcionam as conversões entre bases numéricas.
+Com o desenvolvimento do Planejador de Estudos, consegui perceber como os conteúdos estudados durante o semestre podem ser utilizados para resolver problemas do nosso dia a dia.
+Como trabalho em um almoxarifado, consegui relacionar vários assuntos da disciplina com a minha rotina profissional, principalmente na organização de informações, no controle de estoque e na possibilidade de automatizar algumas tarefas.
+A disciplina me ajudou a enxergar novas possibilidades dentro da computação e despertou ainda mais meu interesse em aprender programação e desenvolver soluções que possam ser úteis tanto na faculdade quanto no trabalho. </p>
 
 **Integrante 3 (_nome_):** _escrever aqui_
 
-**Integrante 4 (_nome_):** _escrever aqui_
+**Integrante 4 (_nome_):** _escrever aqui_f
 
 **Integrante 5 (_nome_):** _escrever aqui_
