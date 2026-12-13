@@ -132,8 +132,8 @@ python planejador_estudos.py
 
 ## Etapa 5: Reflexão crítica
 
-**Anderson diego araujo de freitas:** O que aprendi
-comecei achando que programar era só decorar comando, logo vi que antes vem o pensar, decompor um problema, reconhecer padrões, abstrair o que não importa e montar um algoritmo, mudou o jeito como encaro qualquer tarefa.
+**Anderson diego araujo de freitas:**
+<p align="justify"> comecei achando que programar era só decorar comando, logo vi que antes vem o pensar, decompor um problema, reconhecer padrões, abstrair o que não importa e montar um algoritmo, mudou o jeito como encaro qualquer tarefa.
 Depois a gente colocou isso em prática com a lógica de programação e a dinâmica de programar a “máquina de misto”. Ali caiu a ficha: o computador faz exatamente o que mandamos, não o que a gente quis dizer. Pseudocódigo e fluxograma me ajudaram a organizar a ideia antes de escrever o código.
 No Python, passamos por variáveis, tipos, operadores, if, elif, else e match case, e depois listas e dicionários. Também entendi que fazer funcionar é só o começo. Refatorar, seguir boas práticas e versionar o código evitam muita dor de cabeça.
 Do outro lado, vi o que acontece “por baixo do capô”: arquitetura de Von Neumann, CPU, ciclo de busca, memórias, barramentos, entrada e saída, aprendi também conversão de bases, tabela ASCII e tipos de software. Por fim, métodos ágeis, ciclo de vida do software, paradigmas e mercado me mostraram que desenvolver um sistema é bem mais que digitar código.
@@ -150,7 +150,8 @@ Conversão de bases e ASCII: Em redes, cores no design, memória e codificação
 Tipos de software: Para escolher a ferramenta certa e entender licenças;
 Métodos ágeis e ciclo de vida: Para organizar um projeto: levantar, desenvolver, testar, entregar e manter;
 Paradigmas e mercado: Para escolher linguagens e a área em que quero atuar.
-No fim, saio diferente de como entrei, ainda travo em alguns exercícios, mas agora sei por onde começar: respiro, divido o problema em partes e testo uma etapa de cada vez.
+No fim, saio diferente de como entrei, ainda travo em alguns exercícios, mas agora sei por onde começar: respiro, divido o problema em partes e testo uma etapa de cada vez. </p>
+
 
 **Integrante 2 (_nome_):** _escrever aqui_
 
