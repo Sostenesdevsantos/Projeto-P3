@@ -167,6 +167,7 @@ A disciplina me ajudou a enxergar novas possibilidades dentro da computação e 
 Dois tópicos que achei muito interessantes e úteis foram listas e dicionários, que mostram como organizar e guardar informações de um jeito prático.As aulas foram muito boas, e o professor ensinou muito bem, com calma, bons exemplos e sempre disposto a tirar dúvidas.
 Me interessei muito pela programação e quero continuar aprendendo, inclusive outras linguagens, como o R, que é muito importante na engenharia ambiental, área que quero seguir. O Python que aprendemos abriu meus interesses e vai facilitar o aprendizado de outras linguagens. Sou muito grato ao professor e a toda a experiência. </p>
 
-**Integrante 4 (_nome_):** _escrever aqui_f
+**Iago Gabriel Machado Rodrigues:** 
+<p align="justify"> Na disciplina de Fundamentos da Computação, consegui conhecer um pouco sobre como funciona a programação e a importância da computação no nosso dia a dia. Aprendi que, antes de programar, é necessário entender o problema e pensar em maneiras de resolvê-lo. Também tive contato com conceitos de pensamento computacional, algoritmos, pseudocódigo e fluxogramas, que ajudam a organizar as ideias,conheci um pouco da linguagem Python e aprendi sobre variáveis, tipos de dados, operadores e estruturas condicionais, como o if e o else. Também tive contato com listas e dicionários, além de aprender noções básicas sobre hardware, software e o funcionamento dos computadores. Acredito que os conhecimentos adquiridos poderão ser úteis na faculdade e futuramente no mercado de trabalho, principalmente para compreender melhor a tecnologia e suas aplicações.
 
 **Integrante 5 (_nome_):** _escrever aqui_
